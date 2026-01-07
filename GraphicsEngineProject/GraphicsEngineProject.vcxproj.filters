@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Mesh Files">
+      <UniqueIdentifier>{54294497-299b-4dfd-9366-5df4c641751e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Base Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="G.E.B">
+      <UniqueIdentifier>{61238cf7-b2a1-4155-908c-29e7b0770205}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Player Files">
+      <UniqueIdentifier>{a38db8d3-986a-4312-88cd-653533f67785}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{87da84d5-291a-43db-9d9d-a0afbe7ddc16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NPCFiles">
+      <UniqueIdentifier>{74e4c046-8154-4841-9716-2c9552098957}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseFiles\Window.cpp">
+      <Filter>Base Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BaseFiles\Window.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Core.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\DsHeap.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Shader.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\ConstantBufferClass.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\PipelineState.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Animation.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Maths.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Texture.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Mesh.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Vertex.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\GEMLoader.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\AnimatedMesh.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\StaticMesh.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\Plane.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\Cube.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\Sphere.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\GamesEngineeringBase.h">
+      <Filter>G.E.B</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerFiles\Player.h">
+      <Filter>Player Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerFiles\PlayerCam.h">
+      <Filter>Player Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\GertsnerWave.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\Skybox.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NPCFiles\DuckNPC.h">
+      <Filter>NPCFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\InstancedMesh.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\ParticleSystem.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\SkyboxSphere.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseFiles\Collisionbox.h">
+      <Filter>Base Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshFiles\Sandfloor.h">
+      <Filter>Mesh Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
